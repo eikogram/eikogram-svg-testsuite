@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "suite": "vectory-testsuite",
+  "oracle": {
+    "engine": "vectory-rs",
+    "version": "0.1.0"
+  },
+  "fixtures": {
+    "svg/empty-path.svg": {
+      "sha256": "4144eccd73b51f2610514c7366378fd6513a54ce1fa9c950fbd801a6f49f492d",
+      "size": 128,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 0
+    },
+    "svg/gradients-defs-use.svg": {
+      "sha256": "a17fb02f52feef52a6426c997adb5328ae8d932ba40963b7118f90a51658a271",
+      "size": 791,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 6
+    },
+    "svg/malformed-path.svg": {
+      "sha256": "1f9248293a0795254abbc0faf4dc6066076b7dc23621d1666164a01885854b8e",
+      "size": 124,
+      "parsed": false,
+      "error": "Path"
+    },
+    "svg/malformed-transform.svg": {
+      "sha256": "8e549db314994dd9b2c6bf7c56222c404aa7ce6e1a5141689fd80f6bcd5d8223",
+      "size": 181,
+      "parsed": false,
+      "error": "Transform"
+    },
+    "svg/malformed-xml.svg": {
+      "sha256": "b37fe7f303dfa5b499244a949dc1ed1c79724ba558727895a946d302bb563a99",
+      "size": 139,
+      "parsed": false,
+      "error": "Xml"
+    },
+    "svg/minimal.svg": {
+      "sha256": "fb91f9a03c202c5f160eef644da6f2f704b19ac5c5f8b4c124e1b0b485ad57a0",
+      "size": 42,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": false,
+      "losses_reported": 0
+    },
+    "svg/nested-transforms.svg": {
+      "sha256": "f1fffff809abc9e68c18ed3d80de42dd38d413cd4c81351900b0c2603b999913",
+      "size": 415,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 0
+    },
+    "svg/path-commands.svg": {
+      "sha256": "ec3e131e43bad1ac38166525650011207c5f79a470daaf2836f7b47c8f95a835",
+      "size": 342,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 0
+    },
+    "svg/presentation.svg": {
+      "sha256": "752949fc989096a473e35914726c6002cf58447d9aa81ba000b665e4880099bb",
+      "size": 652,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 1
+    },
+    "svg/primitives.svg": {
+      "sha256": "712adee1d405d53f658f5661bc1a5bd02869ab68e164c548c438bbb99b145651",
+      "size": 399,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 0
+    },
+    "svg/unsupported.svg": {
+      "sha256": "bcff20287c5ad536d48d06a192de247147039ecc06d750136d0a588b3063b485",
+      "size": 542,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 9
+    },
+    "svg/viewbox-percent.svg": {
+      "sha256": "087df92de891ab313facd9d3b4b57d872d52cb70c2c92ff134e30fb355e02114",
+      "size": 184,
+      "parsed": true,
+      "serialize_idempotent": true,
+      "vim_converted": true,
+      "vim_round_trip_identical": true,
+      "losses_reported": 0
+    }
+  }
+}

@@ -1,0 +1,52 @@
+# vectory-testsuite
+
+The cross-platform, cross-language test suite for SVG vectors, consumed by
+https://github.com/claricle/vectory[the vectory gem] (Ruby),
+https://github.com/claricle/vectory-rs[vectory-rs] (Rust), and any other
+consumer, in any language, on any platform.
+
+One corpus, one expectations manifest, many implementations. vectory-rs is
+the reference engine (the oracle): its measured receipts over this corpus
+become the expectations recorded in `expectations/manifest.json`, and
+every other consumer must match them.
+
+## Layout
+
+```sh
+corpus/svg/          # grammar, transform, and structure fixtures (valid and malformed)
+expectations/manifest.json  # per-fixture expectations from the vectory-rs oracle
+script/validate.py            # corpus integrity check (no dependencies)
+```
+
+## The manifest
+
+One entry per fixture:
+
+```json
+{
+  "sha256": "…",            // corpus integrity
+  "size": 820,
+  "parsed": true,           // whether the oracle accepts the file
+  "serialize_idempotent": true,
+  "losses_reported": 6,     // VIM conversion loss-ledger entries
+  "vim_converted": true,
+  "vim_round_trip_identical": true,
+  "error": "Path"           // when rejected: the typed error
+}
+```
+
+Consumers must never panic on any corpus input: parse either succeeds or
+returns a typed error.
+
+## Consuming the suite
+
+- **Rust** (`vectory-rs`): the integration test locates the suite next to
+  the checkout (or `$VECTORY_TESTSUITE`).
+- **Ruby** (the vectory gem): read `corpus/` and compare against the manifest.
+- **Any language**: run `script/validate.py` first to prove corpus integrity.
+
+## Development
+
+```sh
+python3 script/validate.py   # integrity check
+```
