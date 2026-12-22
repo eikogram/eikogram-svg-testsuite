@@ -2,7 +2,7 @@
 
 The cross-platform, cross-language test suite for SVG vectors, consumed by
 https://github.com/eikogram/eikogram-svg-ruby[the vectory gem] (Ruby),
-https://github.com/eikogram/eikogram-svg-rs[vectory-rs] (Rust), and any other
+https://github.com/eikogram/eikogram-svg[vectory-rs] (Rust), and any other
 consumer, in any language, on any platform.
 
 One corpus, one expectations manifest, many implementations. vectory-rs is
